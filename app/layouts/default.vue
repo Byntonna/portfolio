@@ -1,7 +1,7 @@
 <template>
   <div class="sidebar">
     <h1>Контакты</h1>
-    <a href="mailto:lovefrom@rambler.ru">lovefrom@rambler.ru</a>
+    <a href="mailto:hello@agrudin.ru">hello@agrudin.ru</a>
     <a href="https://github.com/Byntonna">GitHub</a>
     <a href="https://telegram.me/unerhort">Telegram</a>
     <p class="remark">100% organic code.</p>
