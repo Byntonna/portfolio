@@ -5,12 +5,16 @@ const card1_content = { title: 'Menura', description: 'B2B сервис для �
 const card2_content = { title: 'АВАЛОН', description: 'Лендинг и блог для питерской коллегии адвокатов. ' +
       'Перенёс сайт с WordPress на собственное решение на Nuxt.', image: 'cards/avalon.webp',
       projectLink: 'https://avaloncollegium.com/', buttonLink: '/avalon'}
-const card3_content = { title: 'Montera', description: 'Кроссплатформенное приложение для учёта личных финансов: доходы ' +
-      'и расходы, цели, история и аналитика с прогнозом. Windows, macOS и Linux, Avalonia UI и .NET (C#).',
-      image: 'cards/montera.webp' }
+const card3_content = {
+  title: 'Shannon', description: 'Инструмент диагностики сети для Android (DNS, TLS, DPI, проверка доступности сайтов и «белых списков»). ' +
+      'Работает без root и телеметрии, открытый исходный код на Kotlin.',
+      image: 'cards/shannon.webp', githubLink: 'https://github.com/Byntonna/Shannon' }
 const card4_content = { title: 'Gate to East Tours', description: 'Сайт с экскурсиями по Китаю с возможностью оставить заявку на ' +
-      'заинтересовавшуюся экскурсию. Сайт приостановлен до завершения регистрации владельца как оператора ' +
-      'персональных данных.', image: 'cards/gate.webp' }
+  'заинтересовавшуюся экскурсию.', projectLink: 'https://tours.gatetoeast.ru/', image: 'cards/gate.webp'
+}
+const card5_content = { title: 'Montera', description: 'Кроссплатформенное приложение для учёта личных финансов: доходы ' +
+      'и расходы, цели, история и аналитика с прогнозом. Windows, macOS и Linux, Avalonia UI и .NET (C#).',
+      image: 'cards/montera.webp', githubLink: 'https://github.com/Byntonna/Montera' }
 
 // const items = ref({card1_content, card2_content, card3_content, card4_content})
 </script>
@@ -21,7 +25,7 @@ const card4_content = { title: 'Gate to East Tours', description: 'Сайт с �
       <h1>Обо мне</h1>
       <p>Меня зовут Александр Грудин, я студент-первокурсник ОмГТУ, учусь на программной инженерии. Беру небольшие
         проекты для реальных заказчиков и довожу их до рабочего продукта. Больше всего мне интересны деплой
-        и инфраструктура. Сейчас в рамках проектной деятельности в вузе разрабатываю игру на Godot.</p>
+        и инфраструктура. В дальнейшем планирую добавить раздел с блогом для этого сайта.</p>
     </section>
     <section>
       <h1>Проекты</h1>
@@ -30,8 +34,12 @@ const card4_content = { title: 'Gate to East Tours', description: 'Сайт с �
           :projectLink="card1_content.projectLink"/>
         <card :title="card2_content.title" :description="card2_content.description" :image="card2_content.image"
           :projectLink="card2_content.projectLink" :is-button-show="true" :buttonLink="card2_content.buttonLink"/>
-        <card :title="card3_content.title" :description="card3_content.description" :image="card3_content.image" />
-        <card :title="card4_content.title" :description="card4_content.description" :image="card4_content.image" />
+        <card :title="card3_content.title" :description="card3_content.description" :image="card3_content.image"
+          :githubLink="card3_content.githubLink"/>
+        <card :title="card4_content.title" :description="card4_content.description" :image="card4_content.image"
+          :projectLink="card4_content.projectLink"/>
+        <card :title="card5_content.title" :description="card5_content.description" :image="card5_content.image"
+          :githubLink="card5_content.githubLink"/>
       </div>
     </section>
   </div>

@@ -49,10 +49,12 @@ button:hover {
 
 p, a {
     color: var(--text-black);
+    text-decoration: none;
 }
 
 a:hover {
     color: mediumblue;
+    text-decoration: underline;
 }
 
 body {
